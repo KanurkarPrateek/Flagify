@@ -1,0 +1,5 @@
+{
+  "name": "Flagify: AI Relationship Analyzer",
+  "description": "Flagify is an AI-powered relationship behavior analyzer that helps users identify red, yellow, and green flag traits in their partner through a personalized 20-question assessment, culminating in a visual relationship health report with actionable advice.",
+  "requestFramePermissions": []
+}
